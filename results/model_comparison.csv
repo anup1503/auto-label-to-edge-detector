@@ -1,0 +1,4 @@
+model,mAP50,mAP50-95,AP50 car,AP50 bus,AP50 truck,AP50 motorcycle
+yolo_autolabels_v1,0.477,0.32,0.524,0.619,0.305,0.458
+yolo_autolabels_v2,0.493,0.327,0.509,0.722,0.281,0.461
+yolo_autolabels_v3,0.538,0.365,0.472,0.866,0.228,0.586

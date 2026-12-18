@@ -1,0 +1,14 @@
+ultralytics
+transformers
+torch
+torchvision
+pillow
+matplotlib
+pandas
+tabulate
+tqdm
+requests
+onnx
+onnxslim
+onnxruntime-gpu
+remotezip

@@ -1,0 +1,6 @@
+format,inference_ms,end_to_end_FPS,mAP50,mAP50-95,size_MB
+PyTorch FP32,10.9,46.1,0.486,0.319,19.2
+PyTorch FP16,13.11,40.2,0.486,0.318,19.2
+ONNX Runtime FP32 (GPU),9.09,45.6,0.495,0.327,37.9
+TensorRT FP16,4.63,61.0,0.496,0.327,95.0
+TensorRT INT8,4.93,61.3,0.48,0.302,56.0
